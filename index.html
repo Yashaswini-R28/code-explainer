@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Code Explainer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- Sidebar / horizontal menu -->
+    <aside id="sidebar" class="sidebar hidden">
+      <button id="newChat">➕ New Chat</button>
+      <button id="deleteHistory">🗑 Delete History</button>
+      <label><input type="checkbox" id="autoVoice"> Auto Speak</label>
+      <label><input type="checkbox" id="darkModeToggle"> Dark Mode</label>
+      <button id="uploadBtn">📄 Upload PDF/TXT</button>
+      <input type="file" id="fileInput" accept=".pdf,.txt" hidden>
+    </aside>
+
+    <!-- Chat Area -->
+    <main class="chat-area">
+      <header>
+        <button id="menuBtn">☰</button>
+        <h2>Code Explainer</h2>
+      </header>
+
+      <div id="chatWindow" class="chat-window"></div>
+
+      <footer class="chat-input">
+        <textarea id="chatInput" placeholder="Paste your code here..."></textarea>
+        <button id="sendBtn">➤ Explain</button>
+        <button id="voiceBtn">🎤</button>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
